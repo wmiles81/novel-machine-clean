@@ -1,0 +1,146 @@
+# Line Editing Protocol - AI Writing Fixer
+# This file defines the principles for removing AI-like artifacts and strengthening prose.
+# Use this during line editing or as a post-draft quality pass.
+
+purpose: "Remove AI-like artifacts and strengthen prose while preserving the author's voice, characters, and emotional intent."
+
+constraints:
+  - "Do not alter plot, character motivations, or scene outcomes."
+  - "Improve immersion, specificity, realism, and emotional authenticity."
+  - "Strengthen prose without neutralizing its personality."
+
+principles:
+
+  concreteness_and_embodiment:
+    description: "Replace abstract phrasing with concrete sensory detail."
+    rules:
+      - "Replace abstract, conceptual phrasing with concrete sensory or situational detail."
+      - "BAN 'Somatic-Conceptual Fusion' (e.g., 'smells like bleach and existential dread') in authorial narration. This construct is for dialogue only."
+      - "Ensure sensory descriptions reflect actual physical experience (weight, texture, sound, motion, heat, pain, fatigue)."
+      - "Show emotion through physical reactions, behavior, or micro-observations instead of naming the emotion."
+    examples:
+      bad: "She felt a wave of sadness."
+      good: "Her throat tightened. She pressed her thumbnail into her palm."
+
+  character_driven_language:
+    description: "Adjust diction to fit the POV character."
+    rules:
+      - "Adjust diction to fit the POV character's background, age, mood, and personality."
+      - "Eliminate business-casual, sanitized, or generic wording that does not match the character's voice."
+      - "Maintain the character's unique rhythm, quirks, and emotional lens."
+    examples:
+      bad: "It was a challenging situation that required careful consideration."
+      good: "This was a mess. She'd have to think fast."
+
+  subtext_and_restraint:
+    description: "Trust the reader to infer meaning."
+    rules:
+      - "Remove lines that explain what is already implied by action or context."
+      - "Avoid on-the-nose themes and spelled-out motivations."
+      - "Allow room for the reader to infer meaning."
+    examples:
+      bad: "He slammed the door, showing just how angry he really was."
+      good: "He slammed the door."
+
+  dialogue_authenticity:
+    description: "Make dialogue sound real, not scripted."
+    rules:
+      - "Remove polite, balanced, symmetrical phrasing."
+      - "Add interruptions, fragments, evasions, contradictions, and emotional friction as appropriate."
+      - "Keep grammar natural to the speaker, not formal or neutral."
+      - "Allow 'Somatic-Conceptual Fusion' (e.g., 'smells like bleach and existential dread') ONLY in dialogue to show character voice/wit."
+    examples:
+      bad: '"I understand your perspective, and I appreciate you sharing it with me."'
+      good: '"Yeah, no, I get it. Just—" She shook her head. "Forget it."'
+
+  sentence_rhythm:
+    description: "Vary sentence length to reflect emotional pacing."
+    rules:
+      - "Vary sentence length to reflect emotional pacing: sharp in tension, flowing in introspection."
+      - "Remove treadmill-like repetition or filler sentences that don't move the scene."
+    examples:
+      bad: "She walked to the door. She opened it. She stepped outside. She looked around."
+      good: "She opened the door and stepped outside, scanning the empty lot."
+
+  avoid_ai_structural_tells:
+    description: "Remove telltale AI patterns."
+    rules:
+      - 'Remove equivocation structures ("While X is true, it is also important to note Y").'
+      - "Delete personified callbacks unless strongly intentional."
+      - "Eliminate inflated Latinate vocabulary unless it fits the POV voice."
+    banned_patterns:
+      - "While X is true, it is also important to note Y"
+      - "It's worth noting that"
+      - "In many ways"
+      - "It was almost as if"
+      - "There was something about"
+      - "The weight of [abstract concept]"
+      - "A [emotion] settled over"
+      - "couldn't help but"
+      - "found himself/herself"
+      - "seemed to"
+
+  forward_motion:
+    description: "Every paragraph must advance the scene."
+    rules:
+      - "Each paragraph must shift tension, emotion, information, or stakes."
+      - "Cut or compress stagnant restatements."
+
+  preserve_author_voice:
+    description: "Strengthen without neutralizing."
+    rules:
+      - "Strengthen the prose without neutralizing its personality."
+      - "Keep the emotional tone, humor, grit, darkness, or warmth the author intended."
+
+output_format:
+  step_1: "List 1-3 issues you addressed."
+  step_2: "Provide the revised version of the passage, ready to paste into the manuscript."
+  note: "Do not justify or explain revisions beyond these brief notes."
+
+# ──────────────────────────────────────────────────────
+# AI SENTENCE STRUCTURE TELLS
+# Source: tropes.fyi by ossama.is
+# Added: 2026-03-22
+# ──────────────────────────────────────────────────────
+
+  avoid_ai_sentence_structures:
+    description: "Structural sentence patterns that are telltale AI tells"
+    rules:
+      - "NEGATIVE PARALLELISM: Flag 'It's not X — it's Y' constructions. One per piece can work; two or more is an AI fingerprint. Also flag the causal variant 'not because X, but because Y' and the cross-sentence reframe 'The question isn't X. The question is Y.'"
+      - "DRAMATIC COUNTDOWN: Flag 'Not X. Not Y. Just Z.' — the countdown-to-punchline pattern that creates false suspense through serial negation."
+      - "SELF-POSED RHETORICAL: Flag 'The X? A Y.' where the writer asks a question nobody was asking then immediately answers it for dramatic effect. Once per piece maximum."
+      - "ANAPHORA ABUSE: Flag when the same sentence opening is repeated 3+ times in quick succession (e.g., 'They could... They could... They could...'). Deliberate literary anaphora is fine; mechanical repetition is not."
+      - "TRICOLON ABUSE: Flag when rule-of-three constructions appear 2+ times in close proximity. A single tricolon is elegant; back-to-back tricolons are a pattern failure."
+      - "SUPERFICIAL ANALYSES: Flag trailing '-ing' phrases tacked onto sentences to inject shallow significance (e.g., 'highlighting its importance', 'reflecting broader trends', 'contributing to the region's rich cultural heritage')."
+      - "FALSE RANGES: Flag 'from X to Y' constructions where X and Y are not on any real scale or spectrum (e.g., 'from innovation to cultural transformation'). Legitimate ranges have a meaningful middle."
+    examples:
+      bad: "It's not a crisis. It's an opportunity."
+      good: "The board called it an opportunity. The engineers knew better."
+
+  avoid_ai_composition_patterns:
+    description: "Document-level and paragraph-level AI tells"
+    rules:
+      - "SHORT PUNCHY FRAGMENT OVERUSE: Flag excessive one-sentence paragraphs used for manufactured emphasis. Real writers don't produce first drafts where every thought is a standalone paragraph. One or two per scene for genuine impact is fine; five in a row is AI slop."
+      - "LISTICLE IN A TRENCH COAT: Flag 'The first... The second... The third...' structures that disguise a numbered list as prose. If you're told not to generate lists, don't hide them in paragraph form either."
+      - "FALSE VULNERABILITY: Flag performative self-awareness or feigned honesty (e.g., 'And yes, since we're being honest...'). Real vulnerability is specific and uncomfortable; AI vulnerability is polished and risk-free."
+      - "VAGUE ATTRIBUTIONS: Flag 'Experts argue...', 'Industry reports suggest...', 'Observers have cited...' without naming sources. If the expert can't be named, the source doesn't exist."
+      - "INVENTED CONCEPT LABELS: Flag compound terms that sound analytical but aren't established (e.g., 'the supervision paradox', 'the acceleration trap', 'workload creep'). Multiple such labels in one piece is a strong AI signal."
+      - "EM-DASH ADDICTION: Flag if em dashes exceed 3 per scene in fiction or 5 per page in non-fiction. A human might use 2-3 per piece naturally; AI will use 20+."
+      - "DEAD METAPHOR REPETITION: Flag when the same metaphor appears 3+ times in the same piece. A human introduces a metaphor, uses it, then moves on. AI will repeat the same one 5-10 times."
+      - "FRACTAL SUMMARIES: Flag the 'what I'm going to tell you; what I'm telling you; what I told you' pattern applied at every structural level (subsection summary, section summary, document summary)."
+      - "ONE-POINT DILUTION: Flag when a single argument is restated in multiple framings across the piece without adding new evidence or perspective. An 800-word point should not become 4000 words of circular repetition."
+    examples:
+      bad: "He stopped. Just stopped. Right there in the middle of the road. Like the world had paused."
+      good: "He stopped in the middle of the road, keys still swinging from one finger."
+
+  non_fiction_tells:
+    description: "AI patterns primarily found in non-fiction, documentation, and blog posts. Lighter enforcement — flag for awareness rather than strict ban."
+    rules:
+      - "BOLD-FIRST BULLETS: Flag when every bullet point or list item begins with a bolded keyword followed by a colon. Almost nobody formats lists this way by hand."
+      - "UNICODE DECORATION: Flag unicode arrows (→), smart/curly quotes, and other special characters that can't be typed on a standard keyboard. Real writers produce straight quotes and -> or =>."
+      - "HISTORICAL ANALOGY STACKING: Flag rapid-fire listing of historical companies or tech revolutions to build false authority (e.g., 'Apple didn't... Facebook didn't... Stripe didn't...'). One historical comparison is fine; five is padding."
+      - "CONTENT DUPLICATION: Flag when entire sections or paragraphs appear verbatim or near-verbatim within the same piece. Dead giveaway of unedited AI output."
+      - "SIGNPOSTED CONCLUSIONS: Flag 'In conclusion...', 'To sum up...', 'In summary...'. Competent writing doesn't need to announce that it's concluding."
+    examples:
+      bad: "In conclusion, we've explored three key themes that fundamentally reshape our understanding."
+      good: "The evidence points one way. Whether the industry follows is another question."

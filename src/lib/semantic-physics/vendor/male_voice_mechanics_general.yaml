@@ -1,0 +1,191 @@
+voice: male
+context: general  # non-erotic — everyday interiority, action, dialogue, conflict, grief, joy, reflection
+version: 1.0
+source_doc: male_voice_mechanics.md  # intimate variant is the primary reference; general variant extracts the non-erotic axes
+purpose: >
+  Machine-readable constraint surface for authentic first-person male interiority outside
+  intimate scenes — work, family, danger, social conflict, grief, longing, ambivalence,
+  relief, awe. Forbidden/required lists drive cliche_collider integration; sentence-style
+  cues drive scene-builder pacing; contrast table protects against female-coded default
+  voice and against the "stoic blank slate" failure mode.
+
+core_differentiator:
+  primary_sense:
+    generic_false: visual_only          # body parts, positions, surface inventory
+    authentic: visual_plus_pragmatic    # what he sees AND what it implies about doable action
+  focus:
+    generic_false: event_report         # "He walked in and saw her."
+    authentic: read_plus_next_move      # what he registered + what he is now thinking of doing about it
+  pacing_of_thought:
+    generic_false: absent_or_minimal
+    authentic: present_but_brief        # short direct internal reactions; analysis exists, lives in the action
+  emotional_disclosure:
+    generic_false: stoic_blank          # he felt nothing / he didn't think about it
+    authentic: indirect_through_physicality_or_action  # gripped the wheel harder; took the long way home; rebuilt the carb at 2am
+
+psychological_mechanics:
+  - name: action_outcome_orientation
+    description: male interiority typically tracks the *next move* even when emotionally loaded
+    voice_directive: thought_includes_what_to_do_not_just_what_is_felt
+  - name: competence_anchor
+    description: identity often grounded in being-good-at-the-thing; emotional pressure is metabolized through doing-the-thing-well-or-failing-at-it
+    voice_directive: surface_the_skill_micro_decision_inside_the_action
+  - name: emotional_compression
+    description: feeling expressed in short bursts or held in physical tension rather than spoken
+    voice_directive: one_short_thought_lands_then_the_action_continues
+  - name: status_awareness
+    description: continuous low-level read of hierarchy, threat, and respect in the room
+    voice_directive: make_this_visible_through_who_he_looks_at_first_and_how_he_carries_his_body
+  - name: protective_default
+    description: when stakes rise, voice often pivots to who-is-in-danger or who-do-I-stand-between
+    voice_directive: braid_protectiveness_in_dont_announce_it
+
+emotional_registers:
+  anger:
+    generic_false: [his_blood_boiled, rage_filled_him, he_saw_red]
+    authentic: [the_quiet_he_went, the_specific_thing_he_didnt_say, the_count_to_ten_he_did_while_walking_to_the_truck, hands_loose_at_sides_deliberately]
+    sentence_style: shorter_blunt_with_held_pressure_or_one_clean_violent_image
+  fear:
+    generic_false: [his_heart_pounded, terror_gripped_him, blood_ran_cold]
+    authentic: [the_exit_he_marked, the_weight_he_already_calculated, the_specific_thing_he_planned_to_grab_if, breath_he_was_now_managing]
+    sentence_style: clipped_inventory_of_options_short_declaratives
+  grief:
+    generic_false: [tears_came, he_was_devastated, his_chest_ached_with_loss]
+    authentic: [the_garage_organized_at_3am, the_unanswered_text_in_drafts, the_chore_done_perfectly_three_times, the_drive_he_took_for_no_reason]
+    sentence_style: spare_observational_sentences_about_doing_things_with_grief_underneath
+  joy:
+    generic_false: [a_grin_spread_across_his_face, he_was_overjoyed]
+    authentic: [the_one_person_he_wanted_to_tell, the_small_competent_thing_he_did_better_than_usual, the_specific_inside_joke_that_landed]
+    sentence_style: short_satisfied_lines_with_an_unguarded_specific
+  shame:
+    generic_false: [embarrassment_washed_over_him, he_wished_he_could_disappear]
+    authentic: [the_eye_contact_he_avoided, the_decision_to_drink_water_instead_of_another_beer, the_replay_of_the_specific_word_he_said]
+    sentence_style: tight_short_present_tense_intrusions
+  longing:
+    generic_false: [he_yearned, his_heart_ached, he_missed_her_terribly]
+    authentic: [the_route_he_didnt_drive, the_jacket_still_on_the_hook, the_song_he_skipped_or_left_on, the_unchanged_voicemail_greeting_he_meant_to_re-record]
+    sentence_style: object_anchored_short_sentences_with_one_unguarded_line
+  ambivalence:
+    generic_false: [he_didnt_know_what_to_think, he_was_torn]
+    authentic: [the_two_actions_he_almost_took_in_succession, the_long_silence_before_answering_a_simple_question]
+    sentence_style: action_then_pause_then_different_action
+  awe:
+    generic_false: [he_was_in_awe, it_took_his_breath_away]
+    authentic: [the_one_specific_detail_he_couldnt_stop_returning_to, the_competent_speechlessness, the_simple_factual_observation_that_carries_the_weight]
+    sentence_style: spare_declarative_one_long_specific
+
+sensory_mapping_default:
+  ratio_target: balanced_visual_with_strong_proprioceptive_anchor
+  prefer:
+    - proprioceptive    # weight, balance, posture, what his body is bracing for
+    - kinesthetic       # the prepared movement, the held tension, the loose-hands readiness
+    - spatial           # distances, exits, line-of-sight, who is between him and what
+    - tactile_practical # grip, temperature of tools, weight of objects he is holding or moving
+    - auditory_alert    # what changed in the sound of the room, the engine note that's wrong
+  deprioritize:
+    - male_gaze_inventory      # listing female body parts as cataloging
+    - generic_atmospheric_paint without functional consequence
+
+internal_thought_patterns:
+  next_move_loop:
+    description: rapid sequence of "could do X, would cost Y, do it / hold"
+    use: action_or_high_stakes_decision_scenes
+  competence_loop:
+    description: focused engagement with the task; emotion processed through the doing
+    use: grief_anger_or_post_revelation_scenes_where_he_works_with_his_hands
+  protective_scan:
+    description: continuous read of who is at risk and from whom
+    use: tense_environment_or_family_scenes
+  delayed_processing:
+    description: doesn't feel the thing until after the situation resolves, often hours later
+    use: post_crisis_or_drive_home_scenes
+
+dialogue_voice:
+  forbidden:
+    - generic_emotional_summary       # "this is really hard for me right now"
+    - over_articulate_default          # essay-paragraph from a character who doesn't talk that way
+    - "I don't know how to say this"   # generic hedge unless characterizing
+  authentic_required:
+    economy: fewer_words_than_the_thought_under_them
+    deflection_through_concrete: redirecting_emotional_question_to_logistics_or_humor
+    naming_the_thing_late: emotional_admission_arrives_as_one_short_sentence_after_practical_setup
+    register_shifts: code_switches_by_audience_authority_intimacy_jobsite_vs_kitchen_table
+    profanity_calibration: some_characters_curse_freely_others_never_consistency_matters
+
+male_vs_female_contrast_general:
+  - aspect: under_stress
+    male_tendency: narrows_to_task_external_action
+    female_tendency: widens_to_read_room_then_acts
+  - aspect: anger_expression
+    male_tendency: volume_force_externalized_OR_dangerous_quiet
+    female_tendency: precision_chosen_word_withholding_or_perfect_calm
+  - aspect: grief
+    male_tendency: withdrawal_solitary_physical_task
+    female_tendency: ritual_repetition_with_specific_objects_or_people
+  - aspect: problem_solving
+    male_tendency: state_solution_propose_action
+    female_tendency: narrate_the_path_through_the_problem_aloud_or_in_interior_voice
+  - aspect: social_navigation
+    male_tendency: status_jockeying_visible_or_deliberately_disengaged
+    female_tendency: status_jockeying_subtle
+  - aspect: vulnerability_disclosure
+    male_tendency: late_short_often_sideways_through_action_or_object
+    female_tendency: earlier_layered_relational
+  - aspect: small_talk
+    male_tendency: information_exchange_or_competitive_banter
+    female_tendency: rapport_building_through_disclosure
+
+forbidden_general:
+  generic_emotional_labels: [devastated, overwhelmed, terrified, ecstatic, furious]  # use only when character voice demands
+  male_writing_clichés:
+    - "he ran a hand through his hair"
+    - "he raked a hand through his hair"
+    - "his jaw clenched"
+    - "a muscle ticked in his jaw"
+    - "he was a man of few words"
+    - "he wasn't good at this kind of thing"
+    - "his hands curled into fists at his sides"
+    - "he found himself"
+    - "he couldn't help but"
+    - "broad shoulders" inventory_default
+  stoic_blank_default: pretending_the_character_has_no_interior_at_all   # absence of thought ≠ male voice
+  performative_masculinity: [unmotivated_violence, blank_aggression_signaling, growling_or_grunting_as_default_dialogue_tag]
+  female_gaze_default: describing_male_body_through_partner_attention_inside_male_POV
+
+authentic_required_general:
+  specific_action_objects: [the_specific_tool_the_specific_route_the_specific_drink_the_specific_song]
+  embodied_emotion: [where_in_the_body_the_feeling_actually_sits_jaw_shoulders_chest_hands_lower_back]
+  competence_through_action: [he_does_the_thing_well_without_narrating_the_doing_well]
+  status_micro_reads: [who_he_nods_to_first_who_he_doesnt_who_he_stands_beside]
+  protectiveness_braided: [the_quiet_recalculation_of_where_to_stand_relative_to_who_is_at_risk]
+  one_unguarded_specific: [the_single_short_sentence_that_lands_because_he_does_not_say_things_like_that]
+
+sentence_structure_by_intensity:
+  calm: declarative_with_room_for_observation
+  alert: clipped_inventory_of_options
+  pressured: short_blunt_actionable
+  overwhelmed: one_image_one_line_then_action
+  recovering: spare_present_tense_anchored_to_a_specific_object_or_task
+
+implementation_checklist_general:
+  before_writing:
+    - identify_the_emotional_register_for_this_scene
+    - identify_the_next_move_he_is_already_calculating
+    - identify_the_specific_object_or_task_he_metabolizes_feeling_through
+    - identify_what_he_will_not_say_and_who_he_will_not_say_it_to
+    - identify_who_he_is_protecting_or_standing_between_even_if_unconsciously
+  during_writing:
+    - balance_visual_with_proprioceptive
+    - brief_thought_bursts_not_essays
+    - braid_competence_through_action
+    - one_unguarded_specific_per_emotionally_loaded_scene
+    - sentence_structure_shifts_with_intensity
+    - delayed_processing_when_appropriate_dont_force_immediate_emotional_articulation
+  forbidden_final_pass:
+    - no_jaw_clenched_or_muscle_ticked_unless_signature
+    - no_hand_through_hair_unless_signature
+    - no_"found_himself"_or_"couldnt_help_but"
+    - no_generic_emotional_labels_devastated_terrified_etc_as_default
+    - no_essay_paragraphs_of_articulate_self_analysis_from_a_taciturn_character
+    - no_blank_stoic_with_zero_interior
+    - no_female_gaze_self_description_inside_male_POV

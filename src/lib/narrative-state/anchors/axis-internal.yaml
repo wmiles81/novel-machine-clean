@@ -1,0 +1,32 @@
+variable: axis_internal
+description: |
+  Scene-level internal axis. Where the POV character is on the wound ↔ growth
+  pull right now. Distinct from `trauma` (which measures how loud the wound
+  is in this moment) and from `mask` (which measures persona integrity).
+  This axis measures which direction the character is being pulled, net,
+  across the scene.
+anchors:
+  - id: wound_dominant
+    summary: The wound is winning. Choices in this scene serve the wound's old contract.
+    behavior: Defensive moves, repeated old patterns, the character ends the scene more inside the wound than they began.
+    prose_tone: The drafter does not provide reassuring framing. The scene's interior conclusion (if any) is wound-shaped.
+
+  - id: wound_pulling
+    summary: The character is being pulled toward the wound. Growth-aligned options exist but are not winning.
+    behavior: Some growth-aligned attempts; they cost and they fail.
+    prose_tone: The reach toward the better choice is visible. The collapse back is visible. The drafter does not pretend the attempt succeeded.
+
+  - id: balanced
+    summary: The pulls are roughly equal; the character is not, in this scene, moving net.
+    behavior: A scene of holding rather than choosing. The character ends about where they started, with the costs of either side visible.
+    prose_tone: Quieter scene. Tension lives in the held-ness, not in motion. Avoid manufactured momentum.
+
+  - id: growth_pulling
+    summary: The character is being pulled toward growth-aligned behavior. The wound resists; the growth side wins this round.
+    behavior: A growth-aligned choice is made and costs are paid. The character ends the scene a step further than they began.
+    prose_tone: The drafter earns the movement. Show what it cost. Do not let the growth move read as easy.
+
+  - id: growth_arrived
+    summary: The character has fully made the growth-aligned choice in this scene. The new behavior is operational, not aspirational.
+    behavior: Behavior consistent with the post-wound self. Old defaults are visibly declined.
+    prose_tone: Plain, settled prose. The drafter does not overplay the achievement. The character does not commemorate the move; they simply act from the new place.

@@ -1,0 +1,38 @@
+variable: axis_relationship
+description: |
+  Scene-level temperature of the central relationship (or the relationship
+  this scene is about). Distinct from per-pair `charge` — `charge` is the
+  charged-state of a pair across the arc; this axis is *this scene's*
+  temperature reading. A scene can have `charge: drawn` between two
+  characters and still read `cold` on the axis if circumstance is keeping
+  them apart.
+anchors:
+  - id: iced
+    summary: Active freeze. Communication is cut or weaponized; warmth is unsafe.
+    behavior: Silence, formal language, refusal of small intimacies, hostile politeness.
+    prose_tone: Sentences run cold and clean. The drafter resists the urge to insert warmth as relief.
+
+  - id: cold
+    summary: Distance is the dominant temperature. No active warmth; the relationship is being managed at arm's length.
+    behavior: Functional exchanges, monitored eye contact, conscious withholding.
+    prose_tone: Affect is restrained. Subtext does most of the work. Small warmths, if any, are noted as exceptions.
+
+  - id: cool
+    summary: Civil neutrality. The pair can interact without strain, but no real heat is moving.
+    behavior: Normal social conduct, no special attention either direction.
+    prose_tone: The relationship is not the engine of this scene. The drafter does not force temperature it hasn't earned.
+
+  - id: warming
+    summary: Real heat is moving for the first time, or after a chill. Both parties feel it.
+    behavior: Earned closeness — a confidence, a small alliance, a shared moment that was not planned.
+    prose_tone: The warmth surprises one or both of them. The drafter lets the surprise sit; does not name the warmth abstractly.
+
+  - id: hot
+    summary: The relationship is the dominant force in the scene. Other plot lines bend to it.
+    behavior: Sustained close attention, mutual reaching, acceptance of risk to stay close.
+    prose_tone: The scene runs at the relationship's tempo. Other characters become background. The drafter does not interrupt the heat with administrative beats.
+
+  - id: fusing
+    summary: A moment of irreversible bond-shift inside this scene. Not just hot — load-bearing.
+    behavior: An exchange both characters will carry forward as permanent. A choice made on the other's behalf without negotiation.
+    prose_tone: Plain language earns this anchor. The drafter resists rhetorical flourish at the threshold; the line that lands is simple and known.

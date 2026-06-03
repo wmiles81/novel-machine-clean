@@ -1,0 +1,36 @@
+variable: trauma
+description: |
+  The active force of the character's wound in the current scene — how much
+  it is distorting present-tense perception and choice. Trauma is not a
+  static backstory fact; it is a force field whose strength changes scene
+  to scene with what the character is touching.
+anchors:
+  - id: dormant
+    summary: The wound is quiet; the character is not currently in its weather.
+    behavior: Open, curious, responsive. Choices serve present goals.
+    prose_tone: Clear-eyed. Sensory detail expands outward. Interior monologue is light or absent.
+    example: "She laughed at the joke without scanning the room first."
+
+  - id: alert
+    summary: The wound is awake but not driving. The character notices triggers and tracks them.
+    behavior: Micro-hesitations, increased perception, choices still rational.
+    prose_tone: One beat of inner attention per trigger; otherwise the surface stays normal.
+    example: "She heard her father's name and the breath went thin for a second. Then she answered the question."
+
+  - id: avoidant_quiet
+    summary: The wound is shaping choices, but only the character knows it.
+    behavior: Subtle steering away from danger zones. The conversation moves; the character moves it.
+    prose_tone: Negative space. What the POV avoids saying or noticing carries the freight. No naming of the wound.
+    example: "There was a perfectly good chair next to him. She took the one by the window instead and didn't ask herself why."
+
+  - id: avoidant_visible
+    summary: The wound is steering visibly. Other characters can see something is off, even if they can't name it.
+    behavior: Brittleness, deflection, sudden topic changes, sharp-edged competence.
+    prose_tone: Performance leaking at the seams. Dialogue feels chosen; the body doesn't match.
+    example: "\"I'm fine,\" she said, and arranged her cup so the chip faced away from him."
+
+  - id: flooded
+    summary: The wound is in charge. Perception is distorted; choices serve the wound, not the self.
+    behavior: Tunnel vision, dissociation, regression to scripted/childhood responses, flight.
+    prose_tone: Tight, fragmented. Sensory channel narrows to one or two inputs. Time stutters.
+    example: "He said her name and the room receded to a small bright tunnel. She was already at the door."

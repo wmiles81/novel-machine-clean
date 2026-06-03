@@ -1,0 +1,204 @@
+voice: male
+version: 1.0
+source_doc: male_voice_mechanics.md
+purpose: >
+  Machine-readable constraint surface for authentic first-person male interiority
+  in intimate scenes. Forbidden/required lists drive cliche_collider integration;
+  sentence-style cues drive scene-builder pacing; act tables drive sensation lookup.
+  Long-form prose examples live in the source_doc and are referenced by anchor.
+
+core_differentiator:
+  axis: visual_action_integration
+  primary_sense:
+    generic_false: visual_only  # body parts, positions
+    authentic: visual_plus_proprioceptive  # what he sees AND what he physically feels
+  focus:
+    generic_false: mechanics  # "I thrust harder."
+    authentic: effect  # "I thrust harder and felt her clench around me."
+  arousal_source:
+    generic_false: body_parts_fixation  # breasts, curves
+    authentic: partner_response  # her sounds, her movements, her loss of control
+  internal_monologue:
+    generic_false: absent_or_minimal
+    authentic: present_but_brief  # short, direct thoughts; reactions, not analyses
+  her_response_as_fuel:
+    description: intense_focus_on_her_reactions_as_arousal
+    voice_example_ref: male_voice_mechanics.md#1
+
+psychological_mechanics:
+  - name: performance_awareness_double_bind
+    components:
+      - in_the_moment_sensation_desire_urgency
+      - monitoring_am_i_doing_this_right_is_she_enjoying_lasting_long_enough
+    note: spectatoring_can_intrude_voice_should_acknowledge_not_pretend
+  - name: control_surrender_paradox
+    components:
+      - wanting_to_maintain_control_pacing_performance_stamina
+      - wanting_to_lose_control_to_her_to_sensation_to_release
+    note: tension_between_these_creates_erotic_charge
+  - name: visual_fixation_with_emotional_undercurrent
+    rule: connect_visual_to_feeling_not_pure_inventory
+
+sensory_mapping:
+  pressure:
+    generic: tight
+    authentic: [grip, squeeze, clench, constrict, vice]
+  heat:
+    generic: warm
+    authentic: [burning, scorching, flushed, fever_hot]
+  friction:
+    generic: felt_good
+    authentic: [drag, slide, slick, resistance, glide]
+  involuntary:
+    generic: couldnt_help_it
+    authentic: [hips_jerking, muscles_locking, breath_catching, hands_fisting]
+  urgency:
+    generic: getting_close
+    authentic: [coiling, building, pressure_at_the_base, tightening_in_the_spine]
+  whole_body_awareness:
+    include: [shoulder_tension, arm_tension, thigh_tension, breathing_changes, heart_pounding_chest_throat_ears, hand_gripping, jaw_clenching, teeth_gritting]
+
+forbidden:
+  clinical_generic: [manhood, member, rod, length]  # unless character voice demands
+  performative_statements: ["I made her scream"]    # show cause, not outcome
+  emotionless_action: ["I kept thrusting"]          # add sensation or observation
+  instant_stamina: marathon_without_acknowledging_urgency
+  objectifying_inventory: listing_body_parts_without_emotional_or_sensory_connection
+
+authentic_required:
+  specific_sensations: [grip, drag, clench, pulse, twitch, ache]
+  her_response_as_fuel: [her_sounds, her_movements, her_reactions]
+  internal_conflict: [more_vs_last, control_vs_surrender]
+  brief_thought_bursts: short_direct_unembellished
+  post_climax_reality: [exhaustion, sensitivity, temporary_disinterest_refractory]
+
+male_vs_female_contrast:
+  - aspect: visuals
+    male_tendency: focus_on_her_body_and_her_reactions_external
+    female_tendency: focus_on_his_reaction_to_her_and_internal_sensation
+  - aspect: pacing
+    male_tendency: linear_build_toward_release_goal_oriented
+    female_tendency: cyclic_wavelike_peaks_and_plateaus
+  - aspect: internal_monologue
+    male_tendency: brief_direct_action_linked
+    female_tendency: longer_associative_emotionally_layered
+  - aspect: desire_expression
+    male_tendency: "I want to [do X] to her"   # active/conquest
+    female_tendency: "I want him to [do X] to me"  # receptive/chosen
+  - aspect: orgasm
+    male_tendency: explosive_release_relief_clarity
+    female_tendency: peak_rolling_diffuse_emotional
+  - aspect: post_climax
+    male_tendency: refractory_relaxation_drowsiness_low_arousal_sensitivity
+    female_tendency: afterglow_bonding_vulnerability_emotional_processing
+
+orgasm_phenomenology:
+  phases:
+    build_up:
+      description: tension_coiling_at_base_of_spine_spreading_fuzziness_urgency
+      voice_quality: sentences_shorten_focus_narrows
+    point_of_no_return:
+      description: release_becomes_inevitable_loss_of_higher_thought
+      voice_quality: fragments_single_words
+    release:
+      description: explosive_burst_3_to_5_seconds_pulsing_contractions_mind_blank
+      voice_quality: near_non_verbal_sensation_only
+    immediate_after:
+      description: brief_peace_hypersensitivity_exhaustion
+      voice_quality: short_declarative_breath_focus
+  physical_sensations:
+    - pressure_building_at_base
+    - tightening_spine_lower_back
+    - pelvic_floor_contractions_rhythmic_involuntary
+    - surge_pulse_of_release
+    - warmth_flooding_outward
+    - sensitivity_spike_almost_painful_to_continue
+  voice_example_ref: male_voice_mechanics.md#6
+
+dominance_psychology:
+  framing:
+    - protective_takes_responsibility_for_experience_and_safety
+    - validated_by_surrender_forced_compliance_offers_nothing
+    - controlled_release_power_restrained_in_daily_life
+    - service_oriented_reads_her_provides_what_she_needs
+  interior_elements:
+    weight_of_responsibility: control_means_be_worthy_of_it
+    her_surrender_as_gift: he_receives_he_doesnt_take
+    control_as_expression: finally_letting_out_force_he_usually_contains
+    protectiveness: even_in_roughness_awareness_of_limits_and_safety
+  voice_example_ref: male_voice_mechanics.md#10
+
+refractory_period:
+  physiology:
+    prolactin: drowsiness_satisfaction_low_libido
+    oxytocin: bonding_promotes_desire_to_hold
+    hypersensitivity: penis_extremely_sensitive_further_touch_uncomfortable
+    refractory_window: minutes_to_hours
+  emotional_states:
+    satisfied_empty:
+      voice_quality: simple_sentences_contentment
+    drowsy:
+      voice_quality: drifting_thoughts_heavy_limbs
+    protective_tender:
+      voice_quality: descriptions_of_closeness_warmth_her_breath
+    vulnerable:
+      voice_quality: shorter_sentences_uncertainty_need_for_reassurance
+  voice_example_ref: male_voice_mechanics.md#11
+
+acts:
+  cunnilingus_giving:
+    sensations:
+      taste_smell: sweet_salty_musky_intimate
+      texture: soft_folds_swelling_clit_slick
+      jaw_effort: sustained_focus_requires_physical_effort
+      her_movement: hips_rocking_thighs_tightening_around_head
+    psychological:
+      - control_sets_pace_pressure_rhythm
+      - power_in_service_making_her_lose_control
+      - her_pleasure_fuels_his_arousal
+    voice_example_ref: male_voice_mechanics.md#7
+  fellatio_receiving:
+    sensations:
+      wet_heat: enveloping_warmth_slickness
+      softness_pressure: lips_tongue_varying_suction
+      frenulum: underside_ridge_highly_sensitive_to_tongue
+      depth_throat: tightness_gag_reflex_vibration
+    psychological:
+      - receiving_without_giving_vulnerable_or_powerful
+      - watching_her_focused_on_his_pleasure_highly_arousing
+      - loss_of_control_harder_to_remain_composed
+    voice_example_ref: male_voice_mechanics.md#8
+  vaginal_penetration_male_pov:
+    sensations:
+      initial_entry: resistance_then_give_then_enveloping_heat
+      grip_clench: squeeze_of_her_muscles_especially_at_arousal_spikes
+      friction_drag: slick_slide_resistance_at_entrance_smoother_deep
+      depth: a_spot_cervix_pressure_against_head
+      temperature: internal_fire_contrasted_with_cooler_external
+    psychological:
+      - watching_her_face_pleasure_pain_threshold_surrender
+      - feeling_her_response_clenching_rocking_matching_rhythm
+      - home_feeling_intimacy_of_being_fully_inside
+    voice_example_ref: male_voice_mechanics.md#9
+
+implementation_checklist:
+  before_writing:
+    - identify_his_goal_pleasure_connection_dominance_submission
+    - acknowledge_performance_anxiety_or_spectatoring_if_present
+    - identify_acts_occurring
+    - identify_power_dynamic_what_control_means
+  during_writing:
+    - balance_visual_with_proprioceptive
+    - include_her_responses_as_arousal_fuel
+    - keep_internal_monologue_brief_and_direct
+    - sentence_structure_coherent_to_shorter_to_fragments_at_peak_to_simple_declaratives_after
+  after_climax:
+    - show_refractory_reality_drowsiness_sensitivity_satisfaction
+    - physical_details_muscles_slack_warmth_held_breath_releasing
+    - emotional_processing_protection_connection_conquest_love
+  forbidden_final_pass:
+    - no_manhood_member_length_unless_voice_demands
+    - no_i_made_her_scream_without_cause
+    - no_marathon_stamina_without_building_urgency
+    - no_body_part_inventory_without_emotional_sensory_connection
+    - no_immediate_recovery_refractory_is_real

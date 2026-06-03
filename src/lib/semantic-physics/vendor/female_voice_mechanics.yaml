@@ -1,0 +1,267 @@
+voice: female
+version: 1.0
+source_doc: female_voice_mechanics.md
+purpose: >
+  Machine-readable constraint surface for authentic first-person female interiority
+  in intimate scenes. Forbidden/required lists drive cliche_collider integration;
+  sentence-style cues drive scene-builder pacing; act tables drive sensation lookup.
+  Long-form prose examples live in the source_doc and are referenced by anchor.
+
+core_differentiator:
+  axis: sensory_motor_integration
+  primary_sense:
+    generic_false: visual  # what is seen — bodies, positions
+    authentic: proprioceptive_tactile  # internal pressure, heat, weight, vibration
+  focus:
+    generic_false: performance  # "I arched my back."
+    authentic: sensation  # "The friction dragged a gasp out of me."
+  arousal_source:
+    generic_false: friction
+    authentic: context_plus_friction  # psychological tension amplifies physical touch
+  internal_monologue:
+    generic_false: descriptive  # narrating the action
+    authentic: associative  # memories, emotional risks, fixation on partner's intent
+  cognitive_fixation:
+    description: brain_as_erogenous_zone
+    voice_example_ref: female_voice_mechanics.md#1
+
+psychological_mechanics:
+  - name: tension_of_surrender_vs_control
+    components:
+      - fear_safety_paradox  # arousal heightened by safe relinquishing of control; articulate the relief
+      - vulnerability_cost   # intimacy is a risk; acknowledge emotional stakes
+  - name: time_dilation
+    cues:
+      - the_drop          # higher-level thinking shuts down at peak; sentences shorten/fragment
+      - hyper_focus       # fixation on single details, exclusion of wider room
+
+sensory_mapping:
+  circulatory:
+    examples: [flushing_heat_chest, flushing_heat_neck, flushing_heat_ears, thumping_pulse, heartbeat_in_the_womb, dizziness]
+  muscular:
+    examples: [involuntary_clenching_thighs, stomach_knots, trembling, reflexive_arching]
+  internal_pressure:
+    examples: [swollen, heavy, full, ache_dull, ache_sharp, pulling]
+  auditory_focus:
+    examples: [breath_hers, breath_his, silence_between_movements, wet_sounds_slap_of_skin]
+
+forbidden:
+  clinical_generic: [tingling, moist, core, release_noun, pleasure_noun, nub, flower]
+  instant_physics: [orgasm_from_single_touch]
+  performative_sounds: ["I moaned"]  # show the sensation that caused the moan instead
+  disembodied_parts: ["my traitorous body", "my sex weeping"]
+
+authentic_required:
+  specific_sensations: [throb, clench, drag, scrape, heavy, raw, sensitive, overwhelmed]
+  psychological_verbs: [wanted, needed, feared, craved, surrendered, took]
+  messiness: [sweat, friction_burn, awkward_angles_that_work, gasping, keen, sob]
+
+male_vs_female_contrast:
+  - aspect: visuals
+    male_tendency: focus_on_parts_and_action  # breasts, legs, pumping, thrusting
+    female_tendency: focus_on_reaction_and_connection  # his expression, his tension
+  - aspect: pacing
+    male_tendency: linear_build_toward_release
+    female_tendency: cyclic_wavelike  # peaks and plateaus, emotional shifts
+  - aspect: desire_expression
+    male_tendency: "I want to [do X] to her"  # active/conquest
+    female_tendency: "I want him to [do X] to me OR I want to make him lose control"  # receptive/power
+  - aspect: post_climax
+    male_tendency: relief_clarity_physical_exhaustion
+    female_tendency: afterglow_vulnerability_emotional_bonding_or_shame_fear
+
+implementation_strategy_for_drafter:
+  precomputation: emotional_risk_what_she_is_afraid_of_feeling
+  sensory_ratio: 3_nonvisual_to_1_visual
+  the_why: every_physical_sensation_connects_to_psychological_reaction
+
+desire_types:
+  spontaneous:
+    description: arises_out_of_the_blue_without_prior_stimulation
+    narrative_use: character_initiates_feels_sudden_urgent_need
+  responsive:
+    description: emerges_in_response_to_arousal_stimulation_or_emotional_context
+    narrative_use: starts_neutral_warms_into_desire_body_leads_mind_catches_up
+    arousal_precedes_conscious_desire: true
+    facilitators: [low_stress, emotional_connection, partner_attention_genuine, permission_to_be_selfish]
+    voice_example_ref: female_voice_mechanics.md#6
+
+orgasm_phenomenology:
+  clitoral:
+    location: localized_surface_intense
+    quality: sharp_focused_explosive
+    pacing: easier_quicker_fast_rhythmic_contractions
+    sentence_style: short_and_sharp
+    voice_example_ref: female_voice_mechanics.md#7
+  vaginal_g_spot:
+    location: deeper_internal_spreading
+    quality: wilder_diffuse_whole_body_emotional
+    pacing: harder_slower_less_controllable
+    sentence_style: longer_rolling
+    voice_example_ref: female_voice_mechanics.md#7
+  blended:
+    description: simultaneous_clitoral_and_vaginal
+    quality: most_intense_full_body_tremors_longer_duration
+    voice_example_ref: female_voice_mechanics.md#7
+
+internal_thought_patterns:
+  categories:
+    self_consciousness:
+      description: worries_about_body_appearance_performance
+      use: vulnerability_relatability_use_sparingly
+    partner_focus:
+      description: observing_his_reactions_reading_his_body
+      use: shows_connection_reciprocity_tension_tool
+    fantasizing_drifting:
+      description: using_fantasy_to_enhance_arousal_or_quiet_anxiety
+      use: shows_active_mental_engagement_reveals_hidden_desires
+    intrusive_thoughts:
+      description: unwanted_distractions_work_chores_random_memories
+      use: adds_realism_return_to_present_carries_erotic_charge
+    sensory_absorption:
+      description: the_drop_external_thought_fades_trancelike
+      use: arrival_point_sentences_fragment_world_narrows_to_body
+  narrative_arc:
+    - entry      # distraction or self-consciousness
+    - shift      # partner does something that demands attention
+    - descent    # thoughts fragmenting, sensory focus increasing
+    - peak       # full absorption, no coherent thought
+    - recovery   # thoughts reforming, emotional processing begins
+  voice_example_ref: female_voice_mechanics.md#8
+
+submission_psychology:
+  framing:
+    - vacation_from_decision_making
+    - act_of_trust
+    - neurobiological_reward  # endorphins, oxytocin, decreased PFC activity
+  interior_elements:
+    relief: exhale_of_letting_go
+    permission: being_allowed_to_want_this
+    trust_as_arousal: control_arousing_because_partner_proven_safe
+    the_edge: could_stop_it_but_chooses_not_to
+  subspace_drop_cues:
+    - fading_coherence
+    - time_distortion
+    - heightened_sensory_diminished_intellectual
+    - feeling_of_floating
+  voice_example_ref: female_voice_mechanics.md#9
+
+afterglow:
+  neurochemistry: [oxytocin, dopamine, prolactin]
+  states:
+    bonded_connected:
+      voice_quality: tender_soft_vulnerable_long_sentences
+    euphoric_floaty:
+      voice_quality: dreamy_fragmented_sensory_impressions
+    vulnerable_exposed:
+      voice_quality: uncertain_cautious_need_for_reassurance
+    postcoital_dysphoria:
+      voice_quality: confusion_withdrawal_irrational_guilt
+  subdrop_cues:
+    physical: [cold, shaky, exhausted]
+    emotional: [needy, tearful, intrusive_self_doubt]
+  voice_example_ref: female_voice_mechanics.md#10
+
+acts:
+  cunnilingus_receiving:
+    sensations:
+      wet_heat: warmth_moisture_of_tongue_on_sensitive_tissue
+      varied_pressure: light_flicks_vs_broad_flat_vs_sucking
+      rhythmic_suction: pulling_drawing_sensation
+      building_intensity: blood_flow_increases_swelling_sensitivity
+      vulnerability_of_position: legs_open_exposed_amplifies_anticipation
+    orgasm_pattern: sharp_localized_fast_rhythm_quick_peak_sensitivity_spike
+    voice_example_ref: female_voice_mechanics.md#13a
+  fellatio_giving:
+    sensations:
+      heat_and_weight: warmth_heft_anchoring
+      texture: shaft_vs_head_veins_smooth_ridges
+      jaw_strain: ache_of_holding_open
+      breath_control: timing_inhales_shallow_breaths
+      gag_reflex: involuntary_catch_can_be_fought_or_surrendered
+      his_sounds: registered_through_vibration_and_proximity
+    psychological:
+      - control_dictates_pace_depth_pressure
+      - power_in_submission_making_him_lose_control
+      - his_pleasure_triggers_her_arousal
+    voice_example_ref: female_voice_mechanics.md#13b
+  vaginal_penetration:
+    anatomy:
+      outer_third: most_nerve_rich_sensitive_to_stretch_friction_temperature
+      inner_canal: registers_pressure_not_fine_touch
+      g_spot: spongy_textured_indirect_clitoral_fullness
+      cervix: pleasurable_or_painful_by_angle_and_arousal
+      a_spot: behind_g_spot_lubrication_reflex_deep_pleasure
+    sensations:
+      initial_stretch: burns_slightly_if_not_fully_aroused
+      fullness: filled_pressure_from_all_sides
+      friction_drag: smooth_when_wet_catching_when_dry
+      g_spot_pressure: have_to_pee_feeling_transforms_to_deep_pleasure
+      deep_impact_cervical: punch_bad_or_deep_aching_pleasure_good
+      clenching_response: involuntary_gripping
+    pacing:
+      build: slower_than_clitoral
+      shape: waves_not_spikes
+      involvement: full_body
+    voice_example_ref: female_voice_mechanics.md#13c
+  anal_penetration:
+    anatomy:
+      lubrication: none_natural_friction_inherent_without_lube
+      sphincter: must_relax_psychological_and_physical
+      nerve_density: rich_erogenous_zone
+      ps_spot: shared_wall_with_vaginal_canal
+      indirect_internal: presses_g_spot_from_behind
+    sensations:
+      initial_resistance: tight_ring_burn_if_forced
+      deliberate_pace: every_millimeter_registers
+      strange_fullness: deeper_more_internal_unfamiliar
+      heat_building: burn_to_warmth_to_pleasure
+      double_awareness: front_and_back_simultaneously
+      vulnerability_amplified: taboo_trust_surrender
+    pain_vs_pleasure:
+      pain_causes: [insufficient_lube, too_fast, insufficient_arousal, wrong_angle]
+      pleasure_causes: [dull_pressure_to_warmth, indirect_vaginal_clitoral, psychological_surrender]
+    voice_example_ref: female_voice_mechanics.md#13d
+  combined_stimulation:
+    combinations: [clitoral_vaginal, clitoral_anal, vaginal_anal_dp, triple]
+    why_intensifies: [shared_nerve_networks, ps_spot_stimulation, signal_overload]
+    internal_voice_at_intensity:
+      - fragments_further
+      - loses_differentiation
+      - may_become_non_verbal
+      - fixates_on_single_words
+    voice_example_ref: female_voice_mechanics.md#13e
+
+positions:
+  missionary:
+    primary: deep_penetration_cervical_contact_eye_contact_emotional_weight
+  doggy_style:
+    primary: g_spot_a_spot_deeper_impersonal_taboo_freedom_to_be_loud
+  cowgirl:
+    primary: she_controls_angle_depth_g_spot_target_clitoral_grinding
+  prone_bone:
+    primary: shallow_clitoral_friction_against_mattress_helpless
+  legs_up_over_shoulders:
+    primary: deepest_penetration_cervical_abdomen_pressure
+
+implementation_checklist:
+  before_writing:
+    - identify_desire_type_spontaneous_or_responsive
+    - identify_emotional_risk
+    - identify_orgasm_type_subjective_feel
+    - identify_power_dynamic_what_surrender_gives_her
+  during_writing:
+    - ratio_3_nonvisual_to_1_visual
+    - thought_pattern_arc_distraction_to_pull_in_to_descent_to_peak_to_recovery
+    - sentence_structure_shift_coherent_to_fragmenting_to_staccato_to_reforming
+    - every_physical_sensation_to_psychological_meaning
+  after_climax:
+    - show_specific_afterglow_state
+    - physical_details_warmth_fading_skin_hypersensitivity_heaviness
+    - emotional_processing_what_does_this_mean_what_shifted
+  forbidden_final_pass:
+    - no_tingling_core_moist_flower_nub
+    - no_i_moaned_without_cause
+    - no_insta_orgasm
+    - no_generic_declarations
+    - no_telepathic_partner_knowledge

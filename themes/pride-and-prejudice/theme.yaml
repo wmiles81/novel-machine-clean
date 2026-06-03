@@ -1,0 +1,38 @@
+world:
+  name: "Regency Household (Pride & Prejudice)"
+  description: "A Regency-era English household navigating the season — propriety, decorum, and quiet observation."
+  voice_hint: "Austen-adjacent register; well-mannered, mildly arch, never coarse"
+
+roles:
+  orchestrator: "Lady of the House"
+  scene-drafter: "Lady's Companion"
+  between-scenes-crew: "Footmen"
+  panel-continuity: "Housekeeper — Records"
+  panel-voice: "Drawing-Room Critic"
+  panel-character-truth: "Companion — Character"
+  panel-pacing: "Steward — Pacing"
+
+phases:
+  setup-phase: "The Drawing Room"
+  active-phase: "The Season"
+  audit-phase: "The Season's End"
+
+units:
+  unit-of-work: "call"
+  unit-of-work-plural: "calls"
+
+gates:
+  gate-check: "the introduction"
+  optional-pilot: "a morning call"
+  back-to-setup: "back to the Drawing Room"
+
+severity:
+  minor: "a small remark"
+  moderate: "a private word"
+  blocking: "the matter must be settled"
+  critical: "the call must be made again"
+  structural: "back to the Drawing Room"
+
+nouns:
+  run-log-noun: "the household journal"
+  final-pass-noun: "the season's reckoning"

@@ -1,0 +1,69 @@
+# tolerance_formula.yaml
+#
+# Composition rule for effective cliché tolerance per (scene, character).
+#
+# Pure structure — no narrative-state inputs here. The bridge invokes the
+# other four mappings to compute the operands, then applies this formula
+# and clamps the result against the character's voice-rigidity ceiling.
+
+formula:
+  base: entropy_profile.cliche_tolerance     # from state_to_entropy_profile.yaml lookup
+  multipliers:
+    - archetype.modifier                     # from character_to_archetype_voice.yaml
+    - stress.modifier                        # from state_to_stress.yaml
+    - context.modifier                       # from context_modifiers below
+  operation: multiply_in_sequence
+
+# Per-passage context modifiers. The scene-drafter selects the active
+# context based on what kind of passage is being generated. A single
+# scene may use several contexts in sequence (a dialogue stretch, then
+# an action beat, then internal monologue); each segment is computed
+# independently.
+context_modifiers:
+  dialogue:
+    modifier: 1.3
+    description: "Spoken words naturally include more prefab language."
+
+  internal_monologue:
+    modifier: 0.8
+    description: "Thoughts should be more specific than speech."
+
+  action_sequence:
+    modifier: 0.7
+    description: "High-stakes moments demand fresh, specific language."
+
+  romantic_beat:
+    modifier: 0.9
+    description: "Emotional intimacy requires specificity to feel earned."
+
+  exposition:
+    modifier: 1.2
+    description: "Informational passages can use some conventional framing."
+
+  default:
+    modifier: 1.0
+    description: "No specific context; pass through."
+
+# Hard bounds on the final value.
+clamp:
+  minimum: 0.0
+  maximum: 1.0
+
+# Voice-rigidity ceiling, applied AFTER clamp. Defined per character on
+# the character file; defaults shown here.
+voice_rigidity_ceilings:
+  high:    0.5      # disciplined voices cap at half tolerance regardless of modifiers
+  medium:  0.75
+  low:     null     # no cap
+
+# Worked example (carried over from the legacy file for reference):
+#
+#   Profile: breezy_dialogue (base 0.3)
+#   Archetype: comic_sidekick (2.5)
+#   Stress: calm (1.0)
+#   Context: dialogue (1.3)
+#
+#   Effective = 0.3 × 2.5 × 1.0 × 1.3 = 0.975
+#
+#   If the character has voice_rigidity: high, final = min(0.975, 0.5) = 0.5
+#   Otherwise final = 0.975

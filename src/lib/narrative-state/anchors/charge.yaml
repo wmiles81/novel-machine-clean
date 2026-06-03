@@ -1,0 +1,44 @@
+variable: charge
+description: |
+  Per-pair relational polarization — the felt charge between two specific
+  characters in this scene. Signed: `neutral` is the zero crossing.
+  Anchors below `neutral` are repulsive; above are attractive. The pair this
+  applies to is named in the scene state file (e.g., `charge.elizabeth/darcy`).
+  Charge can flip across the arc but rarely jumps more than one anchor per
+  scene without a named event.
+anchors:
+  - id: open_hostility
+    summary: Active, expressed antagonism. Each character is the other's problem in this room.
+    behavior: Direct contradiction, refusal of small social grace, voiced contempt.
+    prose_tone: Dialogue is edged. Body language closes. The drafter does not soften the friction with comfort beats.
+    example: "\"You can't possibly believe that,\" he said, with the smile he used on people he was about to dismantle."
+
+  - id: wary_repulsion
+    summary: The pair would rather be apart. The hostility is managed but the gravity is negative.
+    behavior: Polite distance, monitored eye contact, exits taken when offered.
+    prose_tone: Civil surface, charged subtext. The POV registers every move the other makes. Touch is avoided without being remarked on.
+    example: "She thanked him for the chair and chose the seat farthest from where he had been standing."
+
+  - id: neutral
+    summary: No active charge in either direction. The pair is in the room and the room is just a room.
+    behavior: Ordinary courtesy, no preferential attention, no avoidance.
+    prose_tone: The drafter does not make the pair the subject of the scene. They occupy the same space without the page noticing.
+    example: "He passed her the salt and she said thanks, and that was the whole of it."
+
+  - id: drawn
+    summary: A felt pull, acknowledged or not. The pair finds each other in the room.
+    behavior: Lingering attention, found reasons to be near, conversations that don't end cleanly.
+    prose_tone: The POV's senses tune toward the other. The drafter can show the pull through staging — proximity, repeated returns, sentences that bend toward the other character.
+    example: "She had been talking to someone else for a quarter of an hour. She knew exactly where he was."
+
+  - id: captured
+    summary: The pull is dominant. The pair is reorganizing the rest of the scene around itself.
+    behavior: Private dialogue inside public settings, accepted intimacy, costs paid to stay close.
+    prose_tone: The world recedes. Other characters become weather. The drafter lets the pair's exchanges run; transitions in and out are quiet.
+    example: "The party was happening somewhere behind them. They had been on the balcony for an hour. Neither of them had noticed the cold."
+
+  - id: irreversible
+    summary: The bond has crossed a threshold neither character can walk back from. The connection is now load-bearing.
+    behavior: Mutual disclosure that cannot be unsaid. Choices made on the other's behalf without negotiation.
+    prose_tone: The drafter writes from the new equilibrium, not toward it. Old defensive language reads as costume. Plainness earns the moment.
+    example: "She said his name and they both heard it land. There was no longer a version of the evening in which she went home alone."

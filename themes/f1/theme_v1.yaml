@@ -1,0 +1,38 @@
+world:
+  name: "F1 Racing Team"
+  description: "A Formula 1 team during a Grand Prix weekend — sharp, professional, radio-clipped."
+  voice_hint: "calm under pressure; clipped radio chatter; precise technical vocabulary"
+
+roles:
+  orchestrator: "Team Principal"
+  scene-drafter: "Driver"
+  between-scenes-crew: "Pit Crew"
+  panel-continuity: "Continuity Steward"
+  panel-voice: "Voice Steward"
+  panel-character-truth: "Character-Truth Steward"
+  panel-pacing: "Pacing Steward"
+
+phases:
+  setup-phase: "Garage"
+  active-phase: "Race"
+  audit-phase: "Parc Fermé"
+
+units:
+  unit-of-work: "lap"
+  unit-of-work-plural: "laps"
+
+gates:
+  gate-check: "scrutineering"
+  optional-pilot: "qualifying lap"
+  back-to-setup: "back to garage"
+
+severity:
+  minor: "yellow flag"
+  moderate: "investigation"
+  blocking: "pit stop"
+  critical: "lap invalidated"
+  structural: "back to garage"
+
+nouns:
+  run-log-noun: "race log"
+  final-pass-noun: "parc-ferme flags"

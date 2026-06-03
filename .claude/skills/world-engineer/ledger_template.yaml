@@ -1,0 +1,82 @@
+# World State Ledger — populated by the World Engineer in the Garage,
+# updated by the Continuity Mechanic during the Race.
+#
+# Two halves: static_facts (immutable across the book) and
+# dynamic_state (changes per scene).
+
+meta:
+  book_title: null
+  generated_from: dossier.md
+  schema_version: "0.1"
+
+# ─── STATIC FACTS ──────────────────────────────────────────────────────
+
+setting:
+  era: null              # e.g., "Regency, 1813"
+  geography: null        # e.g., "Derbyshire, England"
+  primary_locations: []  # e.g., [Pemberley, Longbourn, London townhouse]
+  season_start: null     # e.g., "late autumn"
+
+rules: []
+  # List of world rules, one per line. Examples:
+  # - entailment_passes_longbourn_to_collins
+  # - unmarried_women_no_solo_carriage_with_man
+  # - magic_costs_physical_strength_to_cast
+
+characters:
+  # Keyed by snake_case name. Example:
+  #
+  # elizabeth_bennet:
+  #   age: 21
+  #   physical:
+  #     eyes: dark
+  #     hair: dark, curled
+  #     build: slight
+  #   residence: Longbourn
+  #   family:
+  #     father: mr_bennet
+  #     mother: mrs_bennet
+  #     sisters: [jane_bennet, mary_bennet, kitty_bennet, lydia_bennet]
+  #   relationships_initial:
+  #     fitzwilliam_darcy: acquaintance, prejudiced
+  #     jane_bennet: sister, closest confidante
+
+props:
+  # Keyed by snake_case name. Foundational props only (exist before page 1).
+  # Plot-introduced props get added by Continuity Mechanic during Race.
+  #
+  # darcys_signet_ring:
+  #   description: Family seal, worn always
+  #   introduced_in: null  # exists pre-book
+  #   significance: identification, family loyalty
+
+# ─── DYNAMIC STATE ─────────────────────────────────────────────────────
+
+knowledge_state:
+  # Populated during Race by Continuity Mechanic.
+  # Each entry: { fact, known_to: [characters], known_since: scene_id }
+  # Example:
+  # - fact: "Darcy proposed at Hunsford"
+  #   known_to: [elizabeth_bennet, fitzwilliam_darcy]
+  #   known_since: scene_17
+
+location_state:
+  # Keyed by scene_id. Tracks where each character is and what location.
+  # Populated during Race.
+  # Example:
+  # scene_01:
+  #   location: Netherfield ballroom
+  #   present: [elizabeth_bennet, jane_bennet, fitzwilliam_darcy, charles_bingley]
+
+relationship_state:
+  # Keyed by scene_id. Tracks changes from previous state.
+  # Populated during Race; only deltas, not full state per scene.
+
+prop_state:
+  # Keyed by scene_id. Where each prop is and who holds it.
+  # Populated during Race; only deltas.
+
+timeline:
+  # Keyed by scene_id. Narrative date and time.
+  # Example:
+  # scene_01: 1813-10-14 evening

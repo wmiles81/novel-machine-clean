@@ -1,0 +1,47 @@
+# state_to_entropy_profile.yaml
+#
+# Narrative-state anchors → SPE entropy profile selection.
+#
+# The entropy profile sets the base cliché tolerance and sentence-variance
+# expectations for the scene. Tolerance is later modified by archetype,
+# stress, and context multipliers (see tolerance_formula.yaml).
+#
+# Rules are ordered; first match wins. Profiles defined in
+# `../entropy_profiles.yaml`.
+
+inputs:
+  - narrative_state.scene.axis_external      # axis-external.yaml
+  - narrative_state.scene.axis_temporal      # axis-temporal.yaml
+  - narrative_state.character.agency         # agency.yaml — secondary signal
+
+rules:
+  - id: action_or_deadline
+    when:
+      any:
+        - axis_external: [threatening, breaking]
+        - axis_temporal: [urgent, last_chance]
+    emit:
+      profile: high_entropy_action
+      rationale: "External threat or closing window → action register, banned-word strictness."
+
+  - id: powerless_under_pressure
+    when:
+      all:
+        - agency: powerless
+        - axis_external: [pressing, threatening]
+    emit:
+      profile: high_entropy_action
+      rationale: "Powerlessness against active pressure → sensory channel narrows; action profile applies."
+
+  - id: quiet_interiority
+    when:
+      all:
+        - axis_external: [calm, stirring]
+        - axis_temporal: [unbounded, ticking]
+    emit:
+      profile: deep_pov_reflection
+      rationale: "Low world pressure and no urgent window → space for reflective register."
+
+default:
+  profile: breezy_dialogue
+  rationale: "Mid-range activity; no extreme reading on external or temporal."

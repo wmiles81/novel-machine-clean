@@ -1,0 +1,36 @@
+meta:
+  book_title: Broken Book
+  generated_from: dossier.md
+  schema_version: "0.1"
+setting:
+  era: Regency, 1813
+  geography: Derbyshire, England
+  primary_locations: [Pemberley]
+  season_start: late autumn
+rules: []
+characters:
+  elizabeth_bennet:
+    age: 21
+    physical:
+      eyes: dark
+props: {}
+knowledge_state:
+  - fact: "Darcy proposed at Hunsford"
+    known_to: [elizabeth_bennet]
+    known_since: Scene_17
+  - fact: "Bingley left for London"
+    known_to: [elizabeth_bennet]
+    known_since: chapter-03-scene-02
+  - fact: "An unattributed rumour"
+    known_to: []
+    known_since: scene_05
+  - fact: "Entry missing known_since"
+    known_to: [elizabeth_bennet]
+location_state:
+  scene_01:
+    location: Netherfield ballroom
+    present: [elizabeth_bennet]
+relationship_state: {}
+prop_state: {}
+timeline:
+  scene_01: 1813-10-14 evening

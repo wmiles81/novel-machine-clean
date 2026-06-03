@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+.pnp.*
+.yarn/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# build outputs
+dist/
+build/
+
+# typescript
+*.tsbuildinfo
+
+# python (carried over)
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# runtime / state
+.omc/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# project runtime — these are written by the running machine, not source
+theme/active.yaml
+run-log.md
+gate-check.md
+final-pass-flags.md
+editing_reports/
+running_summary.md

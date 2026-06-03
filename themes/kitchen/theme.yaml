@@ -1,0 +1,38 @@
+world:
+  name: "Restaurant Kitchen (Brigade de Cuisine)"
+  description: "A high-end restaurant kitchen during dinner service — tight choreography, the pass as gate."
+  voice_hint: "brigade discipline; service-paced; French cuisine vocabulary where it earns its place"
+
+roles:
+  orchestrator: "Executive Chef"
+  scene-drafter: "Line Cook"
+  between-scenes-crew: "Prep Cooks / Garde-Manger"
+  panel-continuity: "Pass Inspector — Continuity"
+  panel-voice: "Pass Inspector — Plating"
+  panel-character-truth: "Pass Inspector — Seasoning"
+  panel-pacing: "Pass Inspector — Timing"
+
+phases:
+  setup-phase: "Mise en Place"
+  active-phase: "Service"
+  audit-phase: "Family Meal Critique"
+
+units:
+  unit-of-work: "course"
+  unit-of-work-plural: "courses"
+
+gates:
+  gate-check: "mise check"
+  optional-pilot: "tasting menu"
+  back-to-setup: "back to recipe development"
+
+severity:
+  minor: "tasting note"
+  moderate: "chef's table call"
+  blocking: "re-fire"
+  critical: "86 and start over"
+  structural: "back to recipe development"
+
+nouns:
+  run-log-noun: "service log"
+  final-pass-noun: "family-meal notes"

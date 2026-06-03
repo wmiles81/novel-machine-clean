@@ -1,0 +1,36 @@
+variable: mask
+description: |
+  The integrity of the persona the character presents to protect the wound.
+  The mask is functional — it works, at a cost. The arc cracks it. Mask state
+  governs what the character will and will not say, and how much of the body
+  the dialogue matches.
+anchors:
+  - id: intact
+    summary: The persona is fully in place. The character is performing comfortably.
+    behavior: Consistent voice, controlled disclosure, predictable moves.
+    prose_tone: Smooth surface. Dialogue and body align. Reader sees the character as the character wants to be seen.
+    example: "He gave the speech he had given a hundred times, and even the joke landed where the joke always landed."
+
+  - id: strained
+    summary: The mask still holds, but maintaining it is costing effort other characters might not notice.
+    behavior: Slightly delayed responses, careful word choice, micro-tension in the body.
+    prose_tone: Surface stays clean; interior tracks the effort. The drafter can name what the mask is suppressing.
+    example: "She smiled the smile that had gotten her through worse rooms than this one and tasted blood where she'd bitten her cheek."
+
+  - id: cracking
+    summary: Visible seams. The performance is leaking. Other characters notice; the character knows they notice.
+    behavior: Word choice becomes sharper or stranger. Body and dialogue stop matching. A real beat slips through.
+    prose_tone: The crack is a permission slip — one true sentence the character did not plan. Then the mask reseats badly.
+    example: "\"I don't —\" She stopped, surprised by her own voice. \"I'm sorry. What did you ask me?\""
+
+  - id: "off"
+    summary: The mask is down. The character is operating from the true self, for better or worse.
+    behavior: Direct speech, exposed reaction, unrehearsed choices. Costly because the wound is exposed.
+    prose_tone: Plain sentences. Less hedging. Sensory detail goes specific instead of decorative. The reader is finally meeting the person under the persona.
+    example: "\"I am terrified,\" he said, which was a sentence he had never said aloud, and the words sat between them like a key on a table."
+
+  - id: reseating
+    summary: The mask is going back on, deliberately, after exposure. The character is taking the persona back as a choice.
+    behavior: Visible recovery; the language returns to a known register but with the awareness that it is a choice now.
+    prose_tone: Familiar voice returns, slightly off-key. The reader feels the cost of putting it back. A line or beat acknowledges, often obliquely, what just happened.
+    example: "\"Anyway,\" she said, in a voice that was almost her old voice, and she turned the page of the menu as if the page mattered."

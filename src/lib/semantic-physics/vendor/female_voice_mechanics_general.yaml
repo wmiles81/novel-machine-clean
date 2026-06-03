@@ -1,0 +1,174 @@
+voice: female
+context: general  # non-erotic — everyday interiority, action, dialogue, conflict, grief, joy, reflection
+version: 1.0
+source_doc: female_voice_mechanics.md  # intimate variant is the primary reference; general variant extracts the non-erotic axes
+purpose: >
+  Machine-readable constraint surface for authentic first-person female interiority outside
+  intimate scenes — work, family, danger, social conflict, grief, longing, ambivalence,
+  relief, awe. Forbidden/required lists drive cliche_collider integration; sentence-style
+  cues drive scene-builder pacing; contrast table protects against male-coded default voice.
+
+core_differentiator:
+  primary_sense:
+    generic_false: visual_external  # narrating what's seen
+    authentic: layered_internal     # body state + emotional read + situational stake all at once
+  focus:
+    generic_false: event_report     # "I walked in and saw him."
+    authentic: read_plus_consequence  # what she registered + what it meant + what shifted
+  pacing_of_thought:
+    generic_false: linear_sequential
+    authentic: associative_layered   # current moment threaded through memory, anticipated cost, partner's mind
+  emotional_disclosure:
+    generic_false: stated            # "I was angry."
+    authentic: indirect_through_behavior_or_metaphor  # gripped the steering wheel, the kitchen suddenly too small
+
+psychological_mechanics:
+  - name: cost_aware_action
+    description: female interiority typically tracks the relational/safety/reputational cost of an action even mid-action
+    voice_directive: braid_the_cost_into_the_doing
+  - name: double_consciousness
+    description: simultaneous awareness of self-doing and self-being-watched (real or imagined)
+    voice_directive: surface_the_watching_self_when_it_intrudes_dont_pretend_it_doesnt
+  - name: tend_and_befriend_default
+    description: under threat, voice often pivots to scanning others' faces and de-escalation before fight/flight
+    voice_directive: include_the_scan_even_in_anger
+  - name: cognitive_load_of_being_perceived
+    description: in mixed-gender or hierarchical settings, voice carries the background tax of managing how she lands
+    voice_directive: make_this_visible_through_small_micro_calculations_not_essays
+
+emotional_registers:
+  anger:
+    generic_false: [she_yelled, she_clenched_her_fists, fury_rose_in_her]
+    authentic: [voice_went_flat, deliberate_calm, registering_what_it_would_cost_to_say_it, the_specific_word_she_swallowed]
+    sentence_style: shorter_but_controlled_clipped_articulate_under_pressure
+  fear:
+    generic_false: [her_heart_pounded, she_was_terrified, blood_ran_cold]
+    authentic: [scanning_exits, listening_for_the_second_sound, the_calculation_about_who_to_call_first, hands_going_quiet]
+    sentence_style: scanning_fragments_with_specific_objects
+  grief:
+    generic_false: [tears_streamed, she_was_devastated, her_world_shattered]
+    authentic: [the_chore_she_couldnt_finish, the_voice_message_she_didnt_delete, the_wrong_drawer_opened_three_times, hunger_forgotten_until_dizziness]
+    sentence_style: long_diffuse_sentences_that_lose_their_grammatical_anchor
+  joy:
+    generic_false: [she_beamed, happiness_filled_her, she_couldnt_stop_smiling]
+    authentic: [the_specific_thing_she_caught_herself_humming, the_friend_she_wanted_to_tell_first, the_small_competent_thing_she_did_with_her_hands]
+    sentence_style: lighter_more_run_on_associative
+  shame:
+    generic_false: [she_blushed, embarrassment_washed_over_her, she_wanted_to_die]
+    authentic: [the_replay_loop_specific_phrase_she_said, the_decision_to_leave_early_so_she_wouldnt_have_to_see_him, the_practiced_indifference_face]
+    sentence_style: tight_present_tense_intrusions_into_otherwise_past_narration
+  longing:
+    generic_false: [she_yearned, her_heart_ached, she_missed_him_deeply]
+    authentic: [the_address_she_almost_typed, the_song_skipped_the_route_avoided, the_uncalibrated_specifics_of_when_she_last_saw_him]
+    sentence_style: object_dense_sentences_lists_of_specifics
+  ambivalence:
+    generic_false: [she_didnt_know_what_to_feel, she_was_conflicted]
+    authentic: [two_sentences_in_succession_that_contradict_each_other_without_resolving, the_simultaneous_holding_of_both_things]
+    sentence_style: braided_clauses_that_refuse_to_pick
+
+sensory_mapping_default:
+  ratio_target: 3_nonvisual_to_1_visual
+  prefer:
+    - tactile_micro    # cold metal of fork tines, paper edge, fabric pilling under thumb
+    - thermal          # room temperature mismatched to body temperature
+    - olfactory        # smell as memory trigger, room-specific signatures
+    - proprioception   # weight of the bag, posture under fatigue, balance
+    - auditory_grain   # which appliance is on, distance of voices, traffic underneath dialogue
+  deprioritize:
+    - generic_visual_inventory  # listing furniture, body parts, clothing without function
+    - "soft golden light" style atmospheric description without specific source
+
+internal_thought_patterns:
+  associative_loop:
+    description: current sensation triggers memory triggers anticipated consequence triggers return to present
+    use: deep_pov_reflection_scenes
+  rehearsal_loop:
+    description: mentally drafting and revising what she will say next, often while another character is still talking
+    use: high_stakes_dialogue_scenes
+  scanning_loop:
+    description: continuous threat or social assessment running underneath the surface activity
+    use: tense_social_or_unsafe_environment_scenes
+  competent_distraction:
+    description: doing a small ordered task to manage overwhelming feeling
+    use: grief_anger_or_post_revelation_scenes
+
+dialogue_voice:
+  forbidden:
+    - "I just—"      # generic hedge unless characterizing
+    - "you know?"    # generic filler unless characterizing
+    - "I guess"      # generic flatness as default fallback
+    - declarative_emotional_summary  # "this is really hard for me right now"
+  authentic_required:
+    specific_naming: [the_exact_object_or_event_being_referenced]
+    deflection_through_concrete: answering_an_emotional_question_by_addressing_a_logistical_one
+    interruption_patterns: she_finishes_other_characters_sentences_when_close_to_them_does_not_when_estranged
+    register_shifts: code_switches_by_audience_class_authority_intimacy
+
+male_vs_female_contrast_general:
+  - aspect: under_stress
+    male_tendency: narrows_to_task_external_action
+    female_tendency: widens_to_read_room_then_acts
+  - aspect: anger_expression
+    male_tendency: volume_force_externalized
+    female_tendency: precision_chosen_word_withholding_or_perfect_calm
+  - aspect: grief
+    male_tendency: withdrawal_solitary_physical_task
+    female_tendency: ritual_repetition_with_specific_objects_or_people
+  - aspect: problem_solving
+    male_tendency: state_solution_propose_action
+    female_tendency: narrate_the_path_through_the_problem_aloud_or_in_interior_voice
+  - aspect: social_navigation
+    male_tendency: status_jockeying_visible
+    female_tendency: status_jockeying_subtle_micro_calculations_about_belonging
+  - aspect: small_talk
+    male_tendency: information_exchange_or_competitive_banter
+    female_tendency: rapport_building_through_disclosure_calibration
+
+forbidden_general:
+  generic_emotional_labels: [devastated, overwhelmed, terrified, ecstatic, furious]  # use only when character voice demands; otherwise show
+  female_writing_clichés:
+    - "she let out a breath she didn't know she was holding"
+    - "she rolled her eyes"
+    - "she huffed"
+    - "she found herself"
+    - "she couldn't help but"
+    - "a single tear rolled down her cheek"
+    - "she squared her shoulders"
+    - "she felt her heart sink"
+    - "she bit her lip"   # generic; specific bite-of-lip when characterizing is fine
+  performative_femininity: [hair_tossing_for_attention, lash_fluttering, deliberate_breathiness]  # cliche unless characterizing
+  male_gaze_default: describing_female_body_through_male_attention_inside_female_POV
+
+authentic_required_general:
+  specific_thought_objects: [the_exact_phrase_she_replayed, the_specific_unfinished_task, the_named_friend_she_wanted_to_call]
+  embodied_emotion: [where_in_the_body_the_feeling_actually_sits_jaw_throat_sternum_lower_back_shoulders]
+  competence_through_action: [she_does_the_thing_well_without_narrating_the_doing_well]
+  micro_calculations: [the_quick_assessment_of_who_in_the_room_to_align_with_when_to_speak_what_to_leave_unsaid]
+  ambivalence_held: [letting_two_feelings_coexist_without_resolving_them_in_one_sentence]
+
+sentence_structure_by_intensity:
+  calm: long_associative_with_clauses
+  alert: shorter_more_object_dense
+  pressured: clipped_punchy_specific
+  overwhelmed: fragments_or_runs_on_past_grammatical_anchor
+  recovering: rhythmic_breath_paced_present_tense_intrusions
+
+implementation_checklist_general:
+  before_writing:
+    - identify_the_emotional_register_for_this_scene
+    - identify_what_she_is_calculating_underneath_the_surface_activity
+    - identify_the_specific_objects_or_named_others_that_anchor_her_thoughts
+    - identify_what_she_is_holding_back_from_saying_and_why
+  during_writing:
+    - ratio_3_nonvisual_to_1_visual
+    - braid_cost_into_action_dont_report_then_react
+    - embodied_emotion_in_specific_body_zone_not_generic_heart_pounded
+    - dialogue_register_matches_audience_and_relational_distance
+    - sentence_structure_shifts_with_intensity
+  forbidden_final_pass:
+    - no_huffed_or_rolled_eyes_unless_character_signature
+    - no_"breath_she_didnt_know_she_was_holding"
+    - no_"found_herself"_or_"couldnt_help_but"
+    - no_generic_emotional_labels_devastated_terrified_etc_as_default
+    - no_male_gaze_self_description_inside_female_POV
+    - no_competent_woman_narrating_her_own_competence

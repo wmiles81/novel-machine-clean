@@ -1,0 +1,36 @@
+variable: desire
+description: |
+  The intensity of the character's conscious want in the current scene.
+  Desire is the engine they think they're running on. (The Need is something
+  else; that lives in the operating-system file, not here.) Desire's level
+  changes scene to scene with what's in front of the character.
+anchors:
+  - id: latent
+    summary: The want is somewhere in the character but is not active in this scene.
+    behavior: Other priorities dominate. The want surfaces only if directly invoked.
+    prose_tone: The drafter does not foreground the want. It may appear as one beat of background noise.
+    example: "Somewhere under the day, the manuscript was still waiting. She did not think about it once."
+
+  - id: naming
+    summary: The character has admitted the want to themselves and is identifying it.
+    behavior: Inner articulation, sometimes a private decision. No external pursuit yet.
+    prose_tone: One clear interior sentence that names the want. The surface action stays ordinary.
+    example: "She wanted, she realized, to know what his handwriting looked like. That was the shape of it."
+
+  - id: pursuing
+    summary: The character is actively moving toward the want; choices and attention are shaped by it.
+    behavior: Visible orientation. Conversations get steered. Time gets allocated.
+    prose_tone: The want shapes scene-level decisions. Other goals compete and lose. The drafter can show the steering without naming it.
+    example: "She had not meant to walk past his office twice. She did anyway."
+
+  - id: gripping
+    summary: The want is louder than the character's better judgment. They are spending capital to reach it.
+    behavior: Risk-taking, narrowed focus, costs accepted that the character would have refused last week.
+    prose_tone: Sentences run a little hot. The character notices the cost and pays it anyway. Other concerns get visibly pushed offstage.
+    example: "She knew exactly what this would do to her morning, and she stayed."
+
+  - id: all_consuming
+    summary: The want has eaten the surrounding life. The character cannot reliably perceive anything outside its frame.
+    behavior: Single-track decisions, missed social cues, ethics renegotiated in real time.
+    prose_tone: Everything in the scene rhymes with the want. Other characters speak and the POV barely hears them. The world goes monochrome around the object.
+    example: "He was saying something about the children. She nodded. The door he was standing in front of was the only thing she could see."

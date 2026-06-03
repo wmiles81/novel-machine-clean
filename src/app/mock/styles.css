@@ -1,0 +1,216 @@
+/* Editorial / letterpress design tokens — applies inside the .mock-root scope. */
+
+@theme {
+  /* Paper + ink */
+  --color-paper: #f7f2e7;
+  --color-paper-2: #f1eadc;
+  --color-paper-3: #ebe2cd;
+  --color-ink: #14110e;
+  --color-ink-2: #2a251f;
+  --color-mute: #6b6357;
+  --color-rule: #c9c1b0;
+  --color-rule-2: #d8d1bf;
+
+  /* Active theme accent — F1: telegraph red */
+  --color-accent: #8b1a1a;
+  --color-accent-soft: #b85959;
+
+  /* Confidence */
+  --color-conf-high: #1f4e3a;
+  --color-conf-med: #8a5a0e;
+  --color-conf-low: #6b6357;
+
+  /* Fonts (provided by next/font as --font-* variables) */
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-source-serif);
+  --font-mono: var(--font-mono-jb);
+}
+
+.mock-root {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body), Georgia, serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  min-height: 100vh;
+}
+
+/* Paper texture — subtle grain via SVG noise, behind everything. */
+.mock-root::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.08  0 0 0 0 0.07  0 0 0 0 0.06  0 0 0 0.05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  background-size: 200px 200px;
+  mix-blend-mode: multiply;
+  opacity: 0.45;
+  z-index: 1;
+}
+
+.mock-root > * { position: relative; z-index: 2; }
+
+/* Display type — Fraunces */
+.mock-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  line-height: 1.02;
+}
+
+/* Small caps tracked label */
+.mock-eyebrow {
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-mute);
+}
+
+.mock-eyebrow-ink {
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+.mock-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+/* Drop cap for chapter heads */
+.mock-dropcap::first-letter {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 700;
+  float: left;
+  font-size: 4.6em;
+  line-height: 0.85;
+  margin-right: 0.06em;
+  margin-top: 0.04em;
+  color: var(--color-ink);
+}
+
+/* Section numbers — slabby, with rule */
+.mock-section-mark {
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+/* Slug button — sharp corners, type-slug aesthetic */
+.mock-slug {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.78em 1.4em;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.18s ease;
+  text-decoration: none;
+}
+.mock-slug:hover { background: var(--color-accent); }
+
+.mock-slug-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-ink);
+}
+.mock-slug-ghost:hover { background: var(--color-ink); color: var(--color-paper); }
+
+.mock-slug-accent {
+  background: var(--color-accent);
+}
+.mock-slug-accent:hover { background: var(--color-ink); }
+
+.mock-slug-disabled {
+  background: transparent;
+  color: var(--color-mute);
+  border: 1px dashed var(--color-rule);
+  cursor: not-allowed;
+}
+.mock-slug-disabled:hover { background: transparent; color: var(--color-mute); }
+
+/* Marginalia — quoted source */
+.mock-margin {
+  font-family: var(--font-body), Georgia, serif;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--color-mute);
+  border-left: 1px solid var(--color-rule);
+  padding: 0.1em 0 0.1em 1em;
+}
+
+.mock-margin-label {
+  font-family: var(--font-mono), monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-mute);
+  margin-bottom: 0.5em;
+  display: block;
+}
+
+/* Rules */
+.mock-rule { border-color: var(--color-rule); border-top-width: 1px; }
+.mock-rule-thick { border-color: var(--color-ink); border-top-width: 2px; }
+.mock-rule-double {
+  border-top: 1px solid var(--color-ink);
+  box-shadow: 0 3px 0 -1.5px var(--color-ink);
+}
+
+/* Decorative initial frame for hero blocks */
+.mock-frame {
+  border: 1px solid var(--color-ink);
+  position: relative;
+}
+.mock-frame::before,
+.mock-frame::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--color-ink);
+}
+.mock-frame::before { top: -5px; left: -5px; background: var(--color-paper); border-right: none; border-bottom: none; }
+.mock-frame::after { bottom: -5px; right: -5px; background: var(--color-paper); border-left: none; border-top: none; }
+
+/* Page chrome top mast */
+.mock-mast {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 1.2em 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+/* Card */
+.mock-card {
+  background: var(--color-paper-2);
+  border: 1px solid var(--color-rule);
+  padding: 1.4em 1.6em;
+  position: relative;
+}
+
+/* Italic figure caption */
+.mock-caption {
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--color-mute);
+}

@@ -1,0 +1,31 @@
+variable: axis_external
+description: |
+  Scene-level external pressure — circumstance, antagonist, stakes, the
+  world pushing on the characters. Distinct from `axis_temporal` (deadline
+  urgency, which can ride on top of external pressure or be present without
+  it). Most genres lean hardest on this axis at structural turning points.
+anchors:
+  - id: calm
+    summary: No active external pressure on the scene. The world is not pushing.
+    behavior: Choices are not coerced by circumstance. The characters could leave; they're staying because they want to.
+    prose_tone: Breathing room. The drafter is allowed to spend lines on texture, character, and craft. Scenes at this anchor pay for themselves with interior or relational work, not plot.
+
+  - id: stirring
+    summary: A first signal of external pressure. The world is preparing to push.
+    behavior: A warning, a small irregularity, a missed call, a name overheard. Not yet acted on.
+    prose_tone: One specific detail registers off-key without being explained. The drafter does not let the POV interpret it yet.
+
+  - id: pressing
+    summary: External pressure is now an active force on the scene. The characters are accounting for it.
+    behavior: Choices visibly bend to outside constraint. Plans get reshaped. Costs get recalculated.
+    prose_tone: Plot beats earn page time. The drafter does not interrupt the pressure with unrelated interiority unless the contrast is the point.
+
+  - id: threatening
+    summary: The external situation can hurt these characters now. The stakes are immediate.
+    behavior: Defensive moves, contingency plans, allies and enemies clarifying. Bodies start tracking exits and weapons (literal or social).
+    prose_tone: Sentences tighten. Sensory channel narrows toward danger. The drafter does not over-decorate; threat reads cleanest in plain prose.
+
+  - id: breaking
+    summary: The external force is landing. Something is being destroyed, lost, or revealed irreversibly in this scene.
+    behavior: Reaction more than action. Characters are responding to events that have outrun their plans.
+    prose_tone: Time goes uneven. Sensory detail goes specific and small. The drafter does not summarize what is happening; the reader sees it through the POV's narrowed channel.

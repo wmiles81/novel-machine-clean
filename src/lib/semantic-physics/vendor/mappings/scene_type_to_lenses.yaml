@@ -1,0 +1,77 @@
+# scene_type_to_lenses.yaml
+#
+# Scene classification → SPE sensory lens selection + scene-specific banned words.
+#
+# Independent of narrative-state anchors — keys off the scene-outline's
+# `scene_type` metadata. Lenses are defined in `../sensory_lenses.yaml`.
+#
+# When a scene type isn't listed, the bridge falls back to a single
+# `acoustics` lens with no extra banned words.
+
+scene_types:
+
+  action_sequence:
+    primary: somatics
+    secondary: thermodynamics
+    banned_words: [suddenly, then, next, quickly]
+    notes: "Internal bodily sensation + heat/energy transfer."
+
+  intimate_moment:
+    primary: tactile_intimacy
+    secondary: proprioception_grounded
+    banned_words: [electricity, spark, shiver, tingle, coil]
+    notes: "Living warmth vs dead objects + body position/weight."
+
+  dialogue_heavy:
+    primary: acoustics
+    secondary: null
+    banned_words: []
+    notes: "Voice quality, silence, room acoustics."
+
+  world_building:
+    primary: specific_grounding
+    secondary: tactile_micro
+    banned_words: []
+    notes: "Brand names, cultural references + small object textures."
+
+  reflection:
+    primary: acoustics
+    secondary: somatics
+    banned_words: []
+    notes: "Sound of silence + internal state."
+
+  chase_or_pursuit:
+    primary: proprioception_grounded
+    secondary: thermodynamics
+    banned_words: [suddenly, then, next, quickly]
+    notes: "Weight, gravity, resistance + exertion heat."
+
+  mystery_reveal:
+    primary: acoustics
+    secondary: somatics
+    banned_words: []
+    notes: "Dramatic silence + gut reaction to truth."
+
+  romantic_tension:
+    primary: tactile_intimacy
+    secondary: acoustics
+    banned_words: [electricity, spark, shiver, tingle]
+    notes: "Touch contrast + voice/breath sounds."
+
+  grief_or_loss:
+    primary: somatics
+    secondary: acoustics
+    banned_words: []
+    notes: "Physical weight of grief + surrounding silence."
+
+  celebration:
+    primary: acoustics
+    secondary: specific_grounding
+    banned_words: []
+    notes: "Sounds of joy + concrete celebratory details."
+
+default:
+  primary: acoustics
+  secondary: null
+  banned_words: []
+  notes: "Unknown scene type; minimal lens prescription."

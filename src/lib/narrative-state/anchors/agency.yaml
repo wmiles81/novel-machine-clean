@@ -1,0 +1,37 @@
+variable: agency
+description: |
+  The character's current capacity to act on their own behalf in the scene.
+  Distinct from desire (what they want) and mask (what they're presenting).
+  Agency tracks whether their choices are theirs — or coerced, performative,
+  or absent. Many "what is this scene doing for the character" failures
+  resolve to scenes where the POV has no agency anchor that moves.
+anchors:
+  - id: powerless
+    summary: The character cannot act. Circumstance, authority, or internal collapse has taken the wheel.
+    behavior: Reception only. Things happen to them. No effective choices available.
+    prose_tone: Passive constructions earn their place here (and almost nowhere else). Sensory channel is what acts; the character does not.
+    example: "The questions kept coming. She gave the answers they wanted. Outside the window, the same bird kept landing on the same branch."
+
+  - id: complying
+    summary: The character is acting, but inside someone else's frame. The shape of the choice is not theirs.
+    behavior: Compliance with rules, scripts, or expectations. Surface assent; interior friction may or may not be present.
+    prose_tone: Choices show as performances of compliance. The drafter may show the cost in the body or in negative space, but the POV does not yet redirect.
+    example: "She signed her name on the line he pointed to. The pen worked. She thought, briefly, of asking what she was signing, and didn't."
+
+  - id: asserting
+    summary: The character is acting on their own behalf, against some resistance, and the resistance is real.
+    behavior: Saying no, naming a need, redirecting a conversation, refusing a frame.
+    prose_tone: Short declaratives. The drafter resists hedging language. The other side of the exchange should push back — assertion against nothing is theater.
+    example: "\"No,\" she said, and waited to see what he would do with that."
+
+  - id: directing
+    summary: The character is setting the terms of the scene. Others are responding to their shape, not the reverse.
+    behavior: Sets the agenda, makes the offer, names the stakes, chooses the location.
+    prose_tone: The POV's choices land first; other characters' choices come as reaction. The drafter lets the character's plan show through the staging.
+    example: "She poured the second drink before he could decline. \"We're going to talk about the contract now,\" she said."
+
+  - id: commanding
+    summary: The character is rewriting the room. Their authority is unquestioned in this moment; other characters arrange themselves around it.
+    behavior: Direction without negotiation. The character's word is taken as the new reality.
+    prose_tone: Cleanest, plainest sentences. No qualifier softens the move. Other characters' reactions are brief. Use sparingly; this anchor pays for itself only when the character has earned the floor.
+    example: "\"Leave,\" he said. They left."

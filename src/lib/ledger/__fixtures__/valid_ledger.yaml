@@ -1,0 +1,39 @@
+meta:
+  book_title: Test Book
+  generated_from: dossier.md
+  schema_version: "0.1"
+setting:
+  era: Regency, 1813
+  geography: Derbyshire, England
+  primary_locations: [Pemberley]
+  season_start: late autumn
+rules: []
+characters:
+  elizabeth_bennet:
+    age: 21
+    physical:
+      eyes: dark
+      hair: dark
+      build: slight
+  fitzwilliam_darcy:
+    age: 28
+    physical:
+      eyes: grey
+      hair: dark
+      build: tall
+props: {}
+knowledge_state:
+  - fact: "Darcy proposed at Hunsford"
+    known_to: [elizabeth_bennet, fitzwilliam_darcy]
+    known_since: scene_17
+  - fact: "Wickham eloped with Lydia"
+    known_to: [elizabeth_bennet]
+    known_since: scene_25
+location_state:
+  scene_01:
+    location: Netherfield ballroom
+    present: [elizabeth_bennet, fitzwilliam_darcy]
+relationship_state: {}
+prop_state: {}
+timeline:
+  scene_01: 1813-10-14 evening

@@ -1,0 +1,31 @@
+variable: axis_temporal
+description: |
+  Scene-level time pressure — deadline urgency, irreversibility of the
+  window, how much runway the character has. An amplifier axis: it
+  intensifies whatever is happening on the other three. A scene can be
+  high on every other axis and still read low here, and vice versa.
+anchors:
+  - id: unbounded
+    summary: No clock is running. The window is effectively infinite for the choice in front of the character.
+    behavior: Decisions are made on their merits. Delays cost nothing structural.
+    prose_tone: The drafter does not manufacture urgency. Scenes at this anchor can take their time and should.
+
+  - id: ticking
+    summary: A clock exists somewhere offstage. The character is aware of it but not yet shaped by it.
+    behavior: Occasional glances at the time, low-grade prioritization, no panic.
+    prose_tone: One small reminder is enough — a clock, a calendar, a mentioned date. The drafter does not return to the device repeatedly at this level.
+
+  - id: deadline_felt
+    summary: The deadline is now an active variable in the character's choices.
+    behavior: Conversations cut shorter. Trade-offs get made for speed. The character notices what they're not doing.
+    prose_tone: The drafter lets the character clock pressure in small concrete ways (an unsent reply, a meeting moved). Avoid abstract "running out of time" phrasing.
+
+  - id: urgent
+    summary: The window is closing now. Action and choice are being made under real time pressure.
+    behavior: Decisions taken with incomplete information. Risk tolerance up. Other characters get shorter answers.
+    prose_tone: Sentences shorten. The drafter does not pause for ornament. Sensory channel reports what helps the next move and skips the rest.
+
+  - id: last_chance
+    summary: This scene is the window. After this, the option closes — or has already closed and is closing on the recognition.
+    behavior: All-in choices. Costs accepted that the character would have refused yesterday. Whatever happens here is what happened.
+    prose_tone: Plain, exposed prose. The drafter does not commemorate the moment; the moment is doing its own work. One unornamented line carries it.

@@ -1,0 +1,153 @@
+# character_to_archetype_voice.yaml
+#
+# Character properties → SPE archetype (tolerance modifier) + voice profile.
+#
+# Reads the character file, not per-scene narrative state. Archetype and
+# voice are character-stable properties; they don't change scene to scene
+# the way stress and entropy profile do.
+#
+# Two outputs:
+#   1. archetype + base modifier (feeds the tolerance formula)
+#   2. voice profile reference (selects gendered voice mechanics; optional)
+
+# ─── Archetype rules ─────────────────────────────────────────────────
+#
+# Ordered match; first wins. Conditions read character properties.
+# `wound` and `truth` are 0.0–1.0 scalars on the character file today;
+# when those get Likert-ized they'll be anchor IDs and the thresholds
+# below convert to anchor sets.
+
+archetype:
+  rules:
+    - id: naive_newcomer
+      when:
+        all:
+          - { field: wound, op: ">=", value: 0.7 }
+          - { field: truth, op: "<=", value: 0.3 }
+      emit:
+        archetype: naive_newcomer
+        modifier: 1.8
+        rationale: "Inexperience manifests as conventional thinking/speaking."
+
+    - id: mentor
+      when:
+        all:
+          - { field: wound, op: "<=", value: 0.3 }
+          - { field: truth, op: ">=", value: 0.7 }
+      emit:
+        archetype: mentor
+        modifier: 0.8
+        rationale: "Wisdom should sound earned and specific."
+
+    - id: villain
+      when:
+        field: role
+        op: "=="
+        value: antagonist
+      emit:
+        archetype: villain
+        modifier: 1.5
+        rationale: "Theatrical villainy permits stylized clichés."
+
+    - id: comic_sidekick
+      when:
+        field: role
+        op: "=="
+        value: comic_relief
+      emit:
+        archetype: comic_sidekick
+        modifier: 2.5
+        rationale: "Their voice IS linguistic inertia."
+
+    - id: authority_figure
+      when:
+        field: role
+        op: "=="
+        value: authority
+      emit:
+        archetype: authority_figure
+        modifier: 1.2
+        rationale: "Professional language is inherently formulaic."
+
+    - id: protagonist_default
+      when:
+        field: role
+        op: "=="
+        value: protagonist
+      emit:
+        archetype: protagonist
+        modifier: 1.0
+        rationale: "Standard tolerance — thoughts should feel original."
+
+    - id: love_interest_default
+      when:
+        field: role
+        op: "=="
+        value: love_interest
+      emit:
+        archetype: love_interest
+        modifier: 1.0
+        rationale: "Matches protagonist for balanced POV."
+
+    - id: minor_default
+      when:
+        field: role
+        op: "=="
+        value: minor
+      emit:
+        archetype: minor_character
+        modifier: 1.5
+        rationale: "Economy of characterization."
+
+  default:
+    archetype: protagonist
+    modifier: 1.0
+    rationale: "Role unspecified; assume protagonist tolerance."
+
+
+# ─── Voice profile rules ─────────────────────────────────────────────
+#
+# Voice profile selection is keyed off the character's `voice_profile`
+# field (preferred) or `gender_voice` field (legacy). Each profile names
+# a YAML document under the SPE root that the bridge will load and apply
+# when this character is POV.
+
+voice:
+  rules:
+    - id: explicit_profile
+      when:
+        field: voice_profile
+        op: "present"
+      emit:
+        profile_ref: "{character.voice_profile}"
+        rationale: "Use whatever voice profile the character file specifies."
+
+    - id: female_default
+      when:
+        field: gender_voice
+        op: "=="
+        value: female
+      emit:
+        profile_ref: female_voice_mechanics.yaml
+        primary_sense: [proprioceptive, tactile]
+        interiority: associative
+        desire_type: responsive
+        pacing: cyclic
+        lens_bias: [tactile_intimacy, somatics, proprioception_grounded]
+
+    - id: male_default
+      when:
+        field: gender_voice
+        op: "=="
+        value: male
+      emit:
+        profile_ref: male_voice_mechanics.yaml
+        primary_sense: [visual, proprioceptive]
+        interiority: direct
+        desire_type: spontaneous
+        pacing: linear
+        lens_bias: [visual_action, thermodynamics, somatics]
+
+  default:
+    profile_ref: null
+    rationale: "No voice profile selected; rely on archetype + stress + lenses alone."

@@ -1,0 +1,38 @@
+world:
+  name: "Mafia Family"
+  description: "A crime family during an operation — loyalty, code, sit-downs, and consequences."
+  voice_hint: "understated menace; dark-comic register; words that mean two things at once"
+
+roles:
+  orchestrator: "Don"
+  scene-drafter: "Soldato"
+  between-scenes-crew: "Capo's crew"
+  panel-continuity: "Consigliere — Loyalty"
+  panel-voice: "Consigliere — Style"
+  panel-character-truth: "Consigliere — Honor"
+  panel-pacing: "Consigliere — Tempo"
+
+phases:
+  setup-phase: "The Sit-Down"
+  active-phase: "The Job"
+  audit-phase: "The After-Action"
+
+units:
+  unit-of-work: "run"
+  unit-of-work-plural: "runs"
+
+gates:
+  gate-check: "the count"
+  optional-pilot: "a small earner"
+  back-to-setup: "family meeting"
+
+severity:
+  minor: "raised eyebrow"
+  moderate: "sit-down"
+  blocking: "make it right"
+  critical: "take the trip upstate"
+  structural: "family meeting"
+
+nouns:
+  run-log-noun: "the books"
+  final-pass-noun: "after-action review"
